@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#FF5A1F</color>
+    <color name="ic_bg">#15202B</color>
+    <style name="AppTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">#15202B</item>
+        <item name="colorPrimaryDark">#15202B</item>
+        <item name="colorAccent">@color/accent</item>
+    </style>
+</resources>
